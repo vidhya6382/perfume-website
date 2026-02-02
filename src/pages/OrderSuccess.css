@@ -1,0 +1,205 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #faf1e6;
+  padding: 0%;
+}
+
+.order-page {
+  width: 100%;
+  padding: 0px;
+}
+
+.hero {
+  height: 60px;
+  background-image: url("/hero.jpg"); 
+  background-size: cover;
+  background-position: center;
+}
+
+.content {
+  max-width: 600px;
+  margin:50px  500px;
+  text-align: center;
+}
+
+.check-icon {
+  width: 60px;
+  height: 60px;
+  background: #d9f7e3;
+  color: #2ecc71;
+  font-size: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: auto;
+}
+
+.sub-text {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.row span {
+  display: block;
+  font-size: 13px;
+  color: #999;
+}
+
+.info-box {
+  background: #fff6e5;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 10px;
+}
+
+.info-box h4 {
+  margin: 0 0 5px;
+}
+
+ul {
+  text-align: left;
+  padding-left: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.primary {
+  background: #e5c4a8;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #ddd;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* ==============================
+   GLOBAL FIXES
+============================== */
+html, body {
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* ==============================
+   TABLET (max-width: 900px)
+============================== */
+@media (max-width: 900px) {
+  .content {
+    max-width: 90%;
+    margin: -40px auto 40px;
+    padding: 0 10px;
+  }
+
+  .row {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .primary,
+  .secondary {
+    width: 100%;
+  }
+}
+
+/* ==============================
+   MOBILE (max-width: 600px)
+============================== */
+@media (max-width: 600px) {
+  .hero {
+    height: 180px;
+  }
+
+  .content {
+    margin: -30px auto 30px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  .sub-text {
+    font-size: 14px;
+  }
+
+  .check-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 26px;
+  }
+
+  .card {
+    padding: 15px;
+  }
+
+  ul {
+    font-size: 14px;
+  }
+
+  .primary,
+  .secondary {
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+/* ==============================
+   EXTRA SMALL DEVICES (max-width: 400px)
+============================== */
+@media (max-width: 400px) {
+  .content {
+    margin: -20px auto 20px;
+  }
+
+  .card {
+    padding: 12px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  .sub-text {
+    font-size: 13px;
+  }
+
+  .check-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.signin-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fff6ed, #f1d2b6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.welcome-text {
+  color: #666;
+  margin-bottom: 22px;
+  font-size: 15px;
+}
+
+.signin-card {
+  width: 400px;
+  background: #fff;
+  padding: 34px;
+  border-radius: 16px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+}
+
+.signin-card h2 {
+  text-align: center;
+  margin-bottom: 26px;
+  font-weight: 500;
+}
+
+.signin-card label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+}
+
+.input-box .icon {
+  margin-right: 10px;
+  opacity: 0.6;
+}
+
+.input-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.forgot {
+  color: #d4a373;
+  cursor: pointer;
+}
+
+.signin-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #e6c3a8;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.signup-text {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.signup-text span {
+  color: #d4a373;
+  cursor: pointer;
+}
